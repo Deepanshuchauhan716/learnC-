@@ -58,12 +58,12 @@ int main() {
 
     // 1d array
 
-    int arr[3] = {10,20,30}; //static array
+    int arr8[3] = {10,20,30}; //static array
     vector<int> v1; // dynamic 1d array
 
     // 2d array
 
-    int arr[3][3] = { // static 2d array
+    int arr9[3][3] = { // static 2d array
         {1,2,3},
         {4,5,5}
     };
@@ -75,4 +75,5 @@ int main() {
     };
 
     return 0;
+    // check
 }
