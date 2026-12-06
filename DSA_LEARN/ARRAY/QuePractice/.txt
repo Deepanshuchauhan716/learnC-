@@ -1,0 +1,161 @@
+Q1. Array ka maximum element find karo.
+
+⚠️ Condition: Single loop, no sorting. int max = arr[0] se start karo.
+
+Q2. Array ka second largest element find karo.
+
+⚠️ Condition: Sorting allowed NAHI. Ek hi pass mein karo.
+
+Q3. Array ko reverse karo (in-place).
+
+⚠️ Condition: Extra array mat lo. Two-pointer use karo.
+
+Q4. Array mein duplicate hai ya nahi check karo.
+
+⚠️ Condition: Sorting allowed. O(n log n) acceptable hai.
+
+Q5. Move all zeros to end (order maintain karo non-zeros ka).
+
+⚠️ Condition: In-place, O(n). Two-pointer (write index) technique.
+
+Q6. Array ka sum aur average nikaalo.
+
+⚠️ Condition: Single loop. Integer division ka dhyan rakh.
+
+Q7. Count even aur odd numbers.
+
+⚠️ Condition: Single pass.
+
+Q8. Array mein kisi element ki frequency count karo.
+
+⚠️ Condition: Linear search. (Hint: map baad mein seekhenge)
+
+Q9. Left rotate array by 1 position.
+
+⚠️ Condition: In-place, O(n). Temp variable use karo.
+
+Q10. Do arrays ka intersection (common elements) nikaalo (unique).
+
+⚠️ Condition: Sorting + two-pointer. O(n log n + m log m).
+
+Q11. Array sorted hai ya nahi check karo.
+
+⚠️ Condition: Single pass, arr[i] > arr[i+1] check.
+
+Q12. Missing number in array [1..n] (ek number missing).
+
+⚠️ Condition: Sum formula use karo. O(n), O(1) space.
+
+Q13. Remove duplicates from sorted array (in-place, return new length).
+
+⚠️ Condition: Two-pointer. O(n). LeetCode #26 ka exact pattern.
+
+Q14. Best time to buy/sell stock (single transaction).
+
+⚠️ Condition: O(n). Min-so-far track karo. LeetCode #121.
+
+Q15. Majority element (> n/2 times).
+
+⚠️ Condition: Boyer-Moore Voting Algorithm use karo. O(n), O(1) space.
+
+🟡 MEDIUM (18 Questions) — Condition: Optimal ya near-optimal chahiye. Brute force likh ke bhi optimize karna.
+Q16. Two Sum — pair ka sum = target.
+
+⚠️ Condition: Sorting + two-pointer ya unordered_map. O(n) expected.
+
+Q17. Maximum subarray sum (Kadane's Algorithm).
+
+⚠️ Condition: O(n). current_sum = max(arr[i], current_sum + arr[i]).
+
+Q18. Maximum product subarray.
+
+⚠️ Condition: O(n). Min aur max dono track karo (negative numbers ke liye).
+
+Q19. Container with most water.
+
+⚠️ Condition: Two-pointer, O(n). LeetCode #11.
+
+Q20. Trapping rain water.
+
+⚠️ Condition: Two-pointer ya prefix-suffix max. O(n), O(1) space (two-pointer wala).
+
+Q21. Subarray with given sum (positive numbers).
+
+⚠️ Condition: Sliding window. O(n).
+
+Q22. Longest subarray with sum K (positive + negative).
+
+⚠️ Condition: Prefix sum + unordered_map. O(n).
+
+Q23. Longest substring without repeating characters (array/string).
+
+⚠️ Condition: Sliding window + frequency array of 256. O(n).
+
+Q24. Sort 0s, 1s, 2s (Dutch National Flag).
+
+⚠️ Condition: One pass, O(n), O(1) space. 3 pointers.
+
+Q25. Next Permutation.
+
+⚠️ Condition: In-place, O(n). LeetCode #31.
+
+Q26. Rotate array by K (right rotation).
+
+⚠️ Condition: O(n), O(1) space. Reverse trick use karo (reverse whole, reverse first k, reverse rest).
+
+Q27. Product of array except self.
+
+⚠️ Condition: Division mat use karo. O(n), O(1) extra space (output array ke alawa).
+
+Q28. Find all duplicates in array [1..n].
+
+⚠️ Condition: O(n), O(1) space. Index marking technique (negate karo).
+
+Q29. Merge two sorted arrays (in-place, first array has extra space).
+
+⚠️ Condition: Backward traversal. O(m+n), O(1) space.
+
+Q30. 3Sum — triplets with sum = 0.
+
+⚠️ Condition: Sorting + two-pointer. O(n²). Duplicates skip karo.
+
+Q31. Maximum consecutive ones (with at most one 0 flip).
+
+⚠️ Condition: Sliding window. O(n).
+
+Q32. Leaders in array (element greater than all to its right).
+
+⚠️ Condition: Right-to-left traversal. O(n).
+
+Q33. Rearrange array alternating positive/negative.
+
+⚠️ Condition: O(n) time, O(n) space allowed. Two-pointer approach.
+
+🔴 HARD (7 Questions) — Condition: Optimal solution chahiye. Time complexity justify karna.
+Q34. Median of two sorted arrays.
+
+⚠️ Condition: O(log(min(m,n))). Binary search on smaller array. LeetCode #4.
+
+Q35. First missing positive.
+
+⚠️ Condition: O(n), O(1) space. Cyclic sort / index placement.
+
+Q36. Maximum sum subarray with at least K elements.
+
+⚠️ Condition: O(n). Kadane + prefix min track karo.
+
+Q37. Longest subarray with equal 0s and 1s.
+
+⚠️ Condition: Convert 0 → -1, prefix sum + map. O(n).
+
+Q38. Minimum swaps to sort array.
+
+⚠️ Condition: O(n log n). Cycle detection in permutation.
+
+Q39. Kth largest element (without full sort).
+
+⚠️ Condition: QuickSelect expected O(n) ya min-heap O(n log k). LeetCode #215.
+
+Q40. Count inversions in array.
+
+⚠️ Condition: Merge sort based. O(n log n). Brute force O(n²) reject.
