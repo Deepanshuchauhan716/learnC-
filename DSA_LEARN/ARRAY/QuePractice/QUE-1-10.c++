@@ -30,37 +30,72 @@
 
 // Q2 — Second Largest Element (with Index) 🎯
 
+// #include <iostream>
+// #include<climits>
+// using namespace std;
+
+// int FindSecondLargest(int arr[],int n)
+// {
+//   int largest = INT_MIN,secondLargest = INT_MIN;
+//   int largestIdx = -1,secondLargestIdx = -1;
+
+//   for(int i = 0; i < n; i++){
+//     if(arr[i] > largest){
+//       secondLargest = largest;
+//       largest = arr[i];
+//       secondLargestIdx = largestIdx;
+//       largestIdx = i;
+//     }
+//     else if(arr[i] > secondLargest && arr[i] != largest) {
+//       secondLargest = arr[i];
+//       secondLargestIdx = i;
+//   }
+
+//   }
+//   return secondLargest;
+// }
+// int main()
+// {
+
+//   int arr[] = {12, 45, 7, 89, 23, 56, 91, 34, 67, 18};
+  // condition
+//   int n = 10;
+//   cout << "Second Largest is : " << FindSecondLargest(arr,n);
+
+//   return 0;
+// }
+
+// Q3 — Reverse Array (In-Place) 🔄
+
 #include <iostream>
-#include<climits>
 using namespace std;
 
-int FindSecondLargest(int arr[],int n)
-{
-  int largest = INT_MIN,secondLargest = INT_MIN;
-  int largestIdx = -1,secondLargestIdx = -1;
+int ReverseArray(int arr[],int n){
 
-  for(int i = 0; i < n; i++){
-    if(arr[i] > largest){
-      secondLargest = largest;
-      largest = arr[i];
-      secondLargestIdx = largestIdx;
-      largestIdx = i;
-    }
-    else if(arr[i] > secondLargest && arr[i] != largest) {
-      secondLargest = arr[i];
-      secondLargestIdx = i;
-  }
+  int left = 0,right = n - 1;
 
+  while(right > left){
+    int temp = arr[left];
+    arr[left] = arr[right];
+    arr[right] = temp;
+
+    left++;
+    right--;
   }
-  return secondLargest;
 }
-int main()
-{
 
-  int arr[] = {12, 45, 7, 89, 23, 56, 91, 34, 67, 18};
-  // condition
-  int n = 10;
-  cout << "Second Largest is : " << FindSecondLargest(arr,n);
+void PrintArray(int arr[],int n){
+  for(int i = 0; i < n; i++){
+    cout << arr[i] << " ";
+  }
+  cout <<endl;
+}
+int main() {
 
-  return 0;
+    int arr[] = {12, 45, 7, 89, 23, 56, 91, 34, 67, 18};
+    int n = 10;
+    ReverseArray(arr,n);
+    PrintArray(arr,n);
+
+    return 0;
 }
