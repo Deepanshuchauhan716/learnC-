@@ -67,35 +67,75 @@
 
 // Q3 — Reverse Array (In-Place) 🔄
 
+// #include <iostream>
+// using namespace std;
+
+// int ReverseArray(int arr[],int n){
+
+//   int left = 0,right = n - 1;
+
+//   while(right > left){
+//     int temp = arr[left];
+//     arr[left] = arr[right];
+//     arr[right] = temp;
+
+//     left++;
+//     right--;
+//   }
+// }
+
+// void PrintArray(int arr[],int n){
+//   for(int i = 0; i < n; i++){
+//     cout << arr[i] << " ";
+//   }
+//   cout <<endl;
+// }
+// int main() {
+
+//     int arr[] = {12, 45, 7, 89, 23, 56, 91, 34, 67, 18};
+//     int n = 10;
+//     ReverseArray(arr,n);
+//     PrintArray(arr,n);
+
+//     return 0;
+// }
+
+// Q4. Array mein duplicate hai ya nahi check karo.
+
 #include <iostream>
 using namespace std;
 
-int ReverseArray(int arr[],int n){
+int SortArray(int arr[],int n){
 
-  int left = 0,right = n - 1;
-
-  while(right > left){
-    int temp = arr[left];
-    arr[left] = arr[right];
-    arr[right] = temp;
-
-    left++;
-    right--;
+  for(int i = 0; i < n; i++){
+    for(int j = i + 1; j < n; j++){
+      if(arr[i] > arr[j]){
+        int temp = arr[i];
+        arr[i] = arr[j];
+        arr[j] = temp;
+      }
+    }
   }
 }
 
-void PrintArray(int arr[],int n){
-  for(int i = 0; i < n; i++){
-    cout << arr[i] << " ";
+int FindDuplicate(int arr[],int n){
+  int found = false;
+  for(int i = 0; i < n - 1; i++){
+    if(arr[i] == arr[i+1] && (i == 0 || arr[i] != arr[i - 1])){
+      cout << "Duplicate element : "<< arr[i] <<" "<<endl;
+      found = true;
+    }
+  }if(!found){
+    cout << "No duplicate element found"<<endl;
   }
-  cout <<endl;
+
 }
 int main() {
 
-    int arr[] = {12, 45, 7, 89, 23, 56, 91, 34, 67, 18};
-    int n = 10;
-    ReverseArray(arr,n);
-    PrintArray(arr,n);
+    int arr[] = {2, 4, 1, 3, 4, 2, 2, 3};
+    int n = 8;
+    SortArray(arr,n);
+    FindDuplicate(arr,n);
 
     return 0;
 }
