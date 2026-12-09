@@ -102,40 +102,76 @@
 
 // Q4. Array mein duplicate hai ya nahi check karo.
 
+// #include <iostream>
+// using namespace std;
+
+// int SortArray(int arr[],int n){
+
+//   for(int i = 0; i < n; i++){
+//     for(int j = i + 1; j < n; j++){
+//       if(arr[i] > arr[j]){
+//         int temp = arr[i];
+//         arr[i] = arr[j];
+//         arr[j] = temp;
+//       }
+//     }
+//   }
+// }
+
+// int FindDuplicate(int arr[],int n){
+//   int found = false;
+//   for(int i = 0; i < n - 1; i++){
+//     if(arr[i] == arr[i+1] && (i == 0 || arr[i] != arr[i - 1])){
+//       cout << "Duplicate element : "<< arr[i] <<" "<<endl;
+//       found = true;
+//     }
+//   }if(!found){
+//     cout << "No duplicate element found"<<endl;
+//   }
+
+// }
+// int main() {
+
+//     int arr[] = {2, 4, 1, 3, 4, 2, 2, 3};
+//     int n = 8;
+//     SortArray(arr,n);
+//     FindDuplicate(arr,n);
+
+//     return 0;
+// }
+
+// Q5. Move all zeros to end (order maintain karo non-zeros ka).
+
 #include <iostream>
 using namespace std;
 
-int SortArray(int arr[],int n){
+int MoveAllZero(int arr[],int n){
+  int right = 0;
 
-  for(int i = 0; i < n; i++){
-    for(int j = i + 1; j < n; j++){
-      if(arr[i] > arr[j]){
-        int temp = arr[i];
-        arr[i] = arr[j];
-        arr[j] = temp;
-      }
+  for(int i = 0; i < n ; i++){
+    if(arr[i] != 0){
+      arr[right]  = arr[i];
+      right++;
     }
+  }
+
+  while(right < n){
+    arr[right] = 0;
+    right++;
   }
 }
 
-int FindDuplicate(int arr[],int n){
-  int found = false;
-  for(int i = 0; i < n - 1; i++){
-    if(arr[i] == arr[i+1] && (i == 0 || arr[i] != arr[i - 1])){
-      cout << "Duplicate element : "<< arr[i] <<" "<<endl;
-      found = true;
-    }
-  }if(!found){
-    cout << "No duplicate element found"<<endl;
+void PrintArray(int arr[],int n){
+  for(int i = 0; i < n; i++){
+    cout << arr[i] << " ";
   }
-
 }
 int main() {
 
-    int arr[] = {2, 4, 1, 3, 4, 2, 2, 3};
-    int n = 8;
-    SortArray(arr,n);
-    FindDuplicate(arr,n);
+    int arr[] = {0, 1, 0, 3, 12};
+    int n = 5;
+    MoveAllZero(arr,n);
+    PrintArray(arr,n);
 
     return 0;
 }
