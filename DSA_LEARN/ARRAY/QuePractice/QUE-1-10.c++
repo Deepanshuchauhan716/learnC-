@@ -142,36 +142,66 @@
 
 // Q5. Move all zeros to end (order maintain karo non-zeros ka).
 
+// #include <iostream>
+// using namespace std;
+
+// int MoveAllZero(int arr[],int n){
+//   int right = 0;
+
+//   for(int i = 0; i < n ; i++){
+//     if(arr[i] != 0){
+//       arr[right]  = arr[i];
+//       right++;
+//     }
+//   }
+
+//   while(right < n){
+//     arr[right] = 0;
+//     right++;
+//   }
+// }
+
+// void PrintArray(int arr[],int n){
+//   for(int i = 0; i < n; i++){
+//     cout << arr[i] << " ";
+//   }
+// }
+// int main() {
+
+//     int arr[] = {0, 1, 0, 3, 12};
+//     int n = 5;
+//     MoveAllZero(arr,n);
+//     PrintArray(arr,n);
+
+//     return 0;
+// }
+
+
+// Q6. Array ka sum aur average nikaalo.
+
+// ⚠️ Condition: Single loop. Integer division ka dhyan rakh.
+
+
 #include <iostream>
 using namespace std;
 
-int MoveAllZero(int arr[],int n){
-  int right = 0;
-
-  for(int i = 0; i < n ; i++){
-    if(arr[i] != 0){
-      arr[right]  = arr[i];
-      right++;
-    }
-  }
-
-  while(right < n){
-    arr[right] = 0;
-    right++;
-  }
-}
-
-void PrintArray(int arr[],int n){
+int FindValue(int arr[],int n){
+  //sum of araay
+  int sum = 0;
   for(int i = 0; i < n; i++){
-    cout << arr[i] << " ";
+    sum = sum + arr[i];
   }
+  int avg = sum / n;
+  cout << "Avg : " << avg<<endl;
+
+  return sum;
 }
+
 int main() {
 
-    int arr[] = {0, 1, 0, 3, 12};
+    int arr[] = {10,20,30,40,50};
     int n = 5;
-    MoveAllZero(arr,n);
-    PrintArray(arr,n);
+    cout << "sum :  " << FindValue(arr,n);
 
     return 0;
 }
