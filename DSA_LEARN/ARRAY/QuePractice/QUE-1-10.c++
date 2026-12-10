@@ -182,26 +182,57 @@
 // ⚠️ Condition: Single loop. Integer division ka dhyan rakh.
 
 
+// #include <iostream>
+// using namespace std;
+
+// int FindValue(int arr[],int n){
+  //sum of araay
+//   int sum = 0;
+//   for(int i = 0; i < n; i++){
+//     sum = sum + arr[i];
+//   }
+//   int avg = sum / n;
+//   cout << "Avg : " << avg<<endl;
+
+//   return sum;
+// }
+
+// int main() {
+
+//     int arr[] = {10,20,30,40,50};
+//     int n = 5;
+//     cout << "sum :  " << FindValue(arr,n);
+
+//     return 0;
+// }
+
+
+// Q7. Count even aur odd numbers.
+
+// ⚠️ Condition: Single pass.
+
+
 #include <iostream>
 using namespace std;
 
-int FindValue(int arr[],int n){
-  //sum of araay
-  int sum = 0;
+int FindEvenOdd(int arr[],int n){
+  int even = 0,odd = 0;
   for(int i = 0; i < n; i++){
-    sum = sum + arr[i];
+    if(arr[i] % 2 == 0){
+      even++;
+    }else{
+      odd++;
+    }
   }
-  int avg = sum / n;
-  cout << "Avg : " << avg<<endl;
-
-  return sum;
+  cout << "Even : " << even<<endl;
+  return odd;
 }
 
 int main() {
 
-    int arr[] = {10,20,30,40,50};
-    int n = 5;
-    cout << "sum :  " << FindValue(arr,n);
+    int arr[] = {1, 2, 3, 4, 5, 6, 8};
+    int n = 7;
 
+    cout << "odd : "<<FindEvenOdd(arr,n);
     return 0;
 }
