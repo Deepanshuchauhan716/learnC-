@@ -212,27 +212,122 @@
 // ⚠️ Condition: Single pass.
 
 
-#include <iostream>
-using namespace std;
+// #include <iostream>
+// using namespace std;
 
-int FindEvenOdd(int arr[],int n){
-  int even = 0,odd = 0;
-  for(int i = 0; i < n; i++){
-    if(arr[i] % 2 == 0){
-      even++;
-    }else{
-      odd++;
-    }
-  }
-  cout << "Even : " << even<<endl;
-  return odd;
-}
+// int FindEvenOdd(int arr[],int n){
+//   int even = 0,odd = 0;
+//   for(int i = 0; i < n; i++){
+//     if(arr[i] % 2 == 0){
+//       even++;
+//     }else{
+//       odd++;
+//     }
+//   }
+//   cout << "Even : " << even<<endl;
+//   return odd;
+// }
 
-int main() {
+// int main() {
 
-    int arr[] = {1, 2, 3, 4, 5, 6, 8};
-    int n = 7;
+//     int arr[] = {1, 2, 3, 4, 5, 6, 8};
+//     int n = 7;
 
-    cout << "odd : "<<FindEvenOdd(arr,n);
-    return 0;
-}
+//     cout << "odd : "<<FindEvenOdd(arr,n);
+//     return 0;
+// }
+
+
+// Q8. Array mein kisi element ki frequency count karo.
+
+// ⚠️ Condition: Linear search. (Hint: map baad mein seekhenge)
+
+// #include <iostream>
+// using namespace std;
+
+// int CountFreq(int arr[],int n,int target){
+
+//   int count = 0;
+//   for(int i = 0; i < n; i++){
+//     if(arr[i] == target){
+//       count++;
+//     }
+//   }
+//   return count;
+// }
+
+// int main() {
+
+//     int arr[] = {2, 4, 2, 5, 2, 7, 4};
+//     int n = 7;
+//     int target = 2;
+//     cout << "Frequenct : " << CountFreq(arr,n,target);
+
+//     return 0;
+// }
+
+// Q9. Left rotate array by 1 position.
+
+// ⚠️ Condition: In-place, O(n). Temp variable use karo.
+
+// #include <iostream>
+// using namespace std;
+
+// int LeftRotate(int arr[],int n){
+//     int lastElement = arr[0];
+
+//     for(int i = 0; i < n-1; i++){
+//       arr[i] = arr[i + 1];
+//     }
+//     arr[n - 1] = lastElement;
+// }
+
+// void PrintArray(int arr[],int n){
+//   for(int i = 0; i < n; i++){
+//     cout << arr[i] << " ";
+//   }
+// }
+
+// int main() {
+
+//     int arr[] = {12,15,18,16,17};
+//     int n = 5;
+//     LeftRotate(arr,n);
+//     PrintArray(arr,n);
+//     return 0;
+// }
+
+// Q10. Do arrays ka intersection (common elements) nikaalo (unique).
+
+// ⚠️ Condition: Sorting + two-pointer. O(n log n + m log m).
+
+// #include <iostream>
+// using namespace std;
+
+// int FindCommon(int arr1[],int arr2[],int n){
+
+//   int i = 0;
+//   int j = 0;
+
+//   while(i < n && j < n){
+//     if(arr1[i] == arr2[j]){
+//       cout << arr1[i]<<" ";
+//       i++;
+//       j++;
+//     }else if(arr1[i] < arr2[j]){
+//         i++;
+//     }else{
+//       j++;
+//     }
+//   }
+// }
+
+// int main() {
+
+//     int arr1[] = {1,2,3,4,5,6};
+//     int arr2[] = {2,4,6,7,8,1};
+//     int n = 6;
+
+//     FindCommon(arr1,arr2,n);
+//     return 0;
+// }
