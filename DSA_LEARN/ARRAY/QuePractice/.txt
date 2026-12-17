@@ -59,6 +59,7 @@ Q15. Majority element (> n/2 times).
 ⚠️ Condition: Boyer-Moore Voting Algorithm use karo. O(n), O(1) space.
 
 🟡 MEDIUM (18 Questions) — Condition: Optimal ya near-optimal chahiye. Brute force likh ke bhi optimize karna.
+
 Q16. Two Sum — pair ka sum = target.
 
 ⚠️ Condition: Sorting + two-pointer ya unordered_map. O(n) expected.
